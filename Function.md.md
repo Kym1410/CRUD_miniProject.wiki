@@ -6,9 +6,7 @@
 
 ### readSubject(Subject s)
 입력받은 과목들을 과목명, 학점, 요일, 시간순으로 출력하는 함수
-![image](https://user-images.githubusercontent.com/80476510/117540136-a1959200-b048-11eb-89de-07e7247bc1b0.png)
-![image](https://user-images.githubusercontent.com/80476510/117540262-55971d00-b049-11eb-8811-30433cac5e77.png)
-![image](https://user-images.githubusercontent.com/80476510/117540262-55971d00-b049-11eb-8811-30433cac5e77.png)
+
 ### updateSubject(Subject *s)
 입력한 과목들 중 원하는 과목을 수정하는 함수
 
