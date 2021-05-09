@@ -7,10 +7,12 @@
 
 ### readSubject(Subject s)
 입력받은 과목들을 과목명, 학점, 요일, 시간순으로 출력하는 함수
+
 ![R함수](https://user-images.githubusercontent.com/80476510/117563816-64321280-b0e3-11eb-9432-e7859bc7b6f1.PNG)
 
 ### updateSubject(Subject *s)
 입력한 과목들 중 원하는 과목을 수정하는 함수
+
 ![U함수](https://user-images.githubusercontent.com/80476510/117563831-8035b400-b0e3-11eb-8292-d4a2731436d2.PNG)
 
 ### deleteSubject(Subject *s)
