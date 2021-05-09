@@ -3,6 +3,7 @@
 
 ### createSubject(subject *s)
 과목명, 학점, 요일, 시간을 입력받아 timetable을 생성하는 함수
+
 ![C함수](https://user-images.githubusercontent.com/80476510/117563824-73b15b80-b0e3-11eb-8716-3e4ca565721c.PNG)
 
 ### readSubject(Subject s)
@@ -17,6 +18,7 @@
 
 ### deleteSubject(Subject *s)
 입력한 과목들 중 원하는 과목을 삭제하는 함수
+
 ![D함수](https://user-images.githubusercontent.com/80476510/117563839-89268580-b0e3-11eb-9501-c27af75e80dd.PNG)
 
 ###  printTimetable(sub,count)
